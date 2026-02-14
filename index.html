@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Compras</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🛒 Lista de Compras</h1>
+
+    <div class="add-item">
+        <input type="text" id="itemInput" placeholder="Digite um item">
+        <button onclick="adicionarItem()">Adicionar</button>
+    </div>
+
+    <div id="listagem"></div>
+
+    <footer>
+        Total: R$ <span id="total">0.00</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
