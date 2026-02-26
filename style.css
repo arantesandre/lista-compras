@@ -1,4 +1,4 @@
-body {
+/* body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 15px;
@@ -49,4 +49,124 @@ footer {
     padding: 15px;
     text-align: center;
     font-size: 18px;
+} */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 15px;
+    background-color: #f4f4f4;
+    display: flex;
+    flex-direction: column;
+    height: 100vh; /* ocupa toda a tela */
+}
+
+h1 {
+    text-align: center;
+}
+
+.add-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+input {
+    padding: 8px;
+    font-size: 16px;
+    flex: 1;
+}
+
+button {
+    padding: 8px 12px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    background: #2d89ef;
+    color: white;
+    border-radius: 4px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* LISTA DE ITENS */
+#listagem {
+    flex: 1;
+    overflow-y: auto; /* torna rolável se muitos itens */
+    margin-bottom: 10px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 10px;
+    background: white;
+    padding: 10px;
+    border-radius: 6px;
+    flex-wrap: nowrap; /* tudo na mesma linha */
+}
+
+.item span[contenteditable] {
+    flex: 1 1 auto; /* ocupa espaço disponível */
+    min-width: 80px;
+    outline: none;
+}
+
+.item input[type="number"],
+.item input[type="text"] {
+    width: 70px; /* menor para caber na mesma linha */
+    padding: 5px;
+    text-align: right;
+}
+
+.qtd {
+    width: 25px;
+    text-align: center;
+}
+
+.item button {
+    min-width: 32px;
+    padding: 5px;
+    font-size: 16px;
+}
+
+/* BOTÃO ZERAR */
+button#zerar {
+    margin-bottom: 10px;
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+}
+
+/* RODAPÉ */
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #222;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 18px;
+    z-index: 10;
+}
+
+/* RESPONSIVIDADE PARA CELULAR */
+@media (max-width: 480px) {
+    .item span[contenteditable] {
+        flex: 1 1 auto;
+        font-size: 14px;
+    }
+
+    .item input[type="number"],
+    .item input[type="text"],
+    .item button,
+    .qtd {
+        font-size: 14px;
+        padding: 4px;
+    }
 }
